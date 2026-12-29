@@ -1,6 +1,6 @@
 // scalar type hold single value it has 4 types
 fn main() {
-    // first is integar type means normal number even intergar type yeah i know they have alot of type lol.
+    // first is integar type means normal number even intergar type have 4 type init, yeah i know they have alot of type lol.
     // Signed: allows negative numbers or positive number including zero.
     let x: i8 = -2; // formula −(2 to the power n − 1) to 2 to the power n − 1 − 1.
     println!("The value of x: {x}");
