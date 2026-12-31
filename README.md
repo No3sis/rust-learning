@@ -30,7 +30,19 @@ I'm documenting my progress, practicing concepts, and saving code examples as I 
 - [x] While Loop
 - [x] For Loop
 
-### 5. More Coming Soon...
+### 5. Functions
+- [ ] Defining Functions
+- [ ] Function Parameters
+- [ ] Statements and Expressions
+- [ ] Return Values
+
+### 6. Ownership
+- [x] Understanding Ownership
+- [x] Move and Copy
+- [x] Ownership with Functions
+- [ ] References and Borrowing
+
+### 7. More Coming Soon...
 
 ## How to Navigate
 
