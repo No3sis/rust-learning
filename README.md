@@ -31,10 +31,12 @@ I'm documenting my progress, practicing concepts, and saving code examples as I 
 - [x] For Loop
 
 ### 5. Functions
-- [ ] Defining Functions
-- [ ] Function Parameters
-- [ ] Statements and Expressions
-- [ ] Return Values
+- [x] Defining Functions
+- [x] Parameters and Arguments
+- [x] Function return using Implicit return
+- [x] Function return2 using Explicit return
+- [x] Function return using if, else
+- [x] Function return using tuples
 
 ### 6. Ownership
 - [x] Understanding Ownership
