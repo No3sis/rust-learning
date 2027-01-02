@@ -42,7 +42,9 @@ I'm documenting my progress, practicing concepts, and saving code examples as I 
 - [x] Understanding Ownership
 - [x] Move and Copy
 - [x] Ownership with Functions
-- [ ] References and Borrowing
+- [x] References
+- [x] Mutable References
+- [x] Borrowing Rules 
 
 ### 7. More Coming Soon...
 
